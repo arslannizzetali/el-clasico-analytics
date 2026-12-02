@@ -1,13 +1,15 @@
 # El Clásico in the Messi era: 29 league Clásicos, 2005–2021
 
+### ⬇ [Download the dashboard (single HTML file)](https://github.com/arslannizzetali/el-clasico-analytics/releases/latest/download/el-clasico-dashboard.html) · 🌐 [Open it online](https://arslannizzetali.github.io/el-clasico-analytics/)
+
+Download, double-click, and browse all the results in your browser. The same file is also in this repo: [`el-clasico-dashboard.html`](el-clasico-dashboard.html).
+
 A match-by-match tactical analysis of **29 Real Madrid – Barcelona La Liga matches** (November 2005 – April 2021),
 set against 524 Barcelona league matches, the complete 2015/16 season and 7 Champions League finals, built from
 StatsBomb's free event data. Every number traces back to individual events, and every claim comes with how sure we
 can be about it.
 
 ## 👉 [Open the interactive dashboard](https://arslannizzetali.github.io/el-clasico-analytics/)
-
-**[⬇ Download as a single HTML file](https://github.com/arslannizzetali/el-clasico-analytics/releases/latest/download/el-clasico-dashboard.html)** and open it in any browser: all results are inside the file.
 
 Four tabs: the Clásico, league context, special seasons and Champions League finals. Every table carries 90% bootstrap
 intervals. **[One-page summary](docs/summary.md)**
