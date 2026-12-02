@@ -7,6 +7,8 @@ can be about it.
 
 ## 👉 [Open the interactive dashboard](https://arslannizzetali.github.io/el-clasico-analytics/)
 
+**[⬇ Download as a single HTML file](https://github.com/arslannizzetali/el-clasico-analytics/releases/latest/download/el-clasico-dashboard.html)** and open it in any browser: all results are inside the file.
+
 Four tabs: the Clásico, league context, special seasons and Champions League finals. Every table carries 90% bootstrap
 intervals. **[One-page summary](docs/summary.md)**
 
